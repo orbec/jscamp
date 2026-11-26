@@ -1,0 +1,31 @@
+{
+  "name": "09-ci-cd-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.ts",
+  "type": "module",
+  "scripts": {
+    "start": "node app.ts",
+    "watch": "node --watch app.ts",
+    "seed": "node src/db/seed.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ai": "^7.0.150",
+    "better-sqlite3": "^13.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.1",
+    "openai": "^7.39.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.5"
+  },
+  "keywords": [],
+  "author": "Jairo",
+  "license": "ISC"
+}

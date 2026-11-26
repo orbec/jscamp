@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Remoto",
+    "value": "remoto"
+  },
+  {
+    "name": "Ciudad de México",
+    "value": "cdmx"
+  },
+  {
+    "name": "Guadalajara",
+    "value": "guadalajara"
+  },
+  {
+    "name": "Barcelona",
+    "value": "barcelona"
+  },
+  {
+    "name": "Buenos Aires",
+    "value": "bsas"
+  },
+  {
+    "name": "Madrid",
+    "value": "madrid"
+  },
+  {
+    "name": "Valencia",
+    "value": "valencia"
+  },
+  {
+    "name": "Bogotá",
+    "value": "bogota"
+  },
+  {
+    "name": "Lima",
+    "value": "lima"
+  },
+  {
+    "name": "Santiago de Chile",
+    "value": "santiago"
+  },
+  {
+    "name": "Monterrey",
+    "value": "monterrey"
+  }
+]

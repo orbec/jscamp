@@ -1,0 +1,22 @@
+[
+  {
+    "name": "React",
+    "value": "react"
+  },
+  {
+    "name": "Node",
+    "value": "node"
+  },
+  {
+    "name": "Javascript",
+    "value": "javascript"
+  },
+  {
+    "name": "Python",
+    "value": "python"
+  },
+  {
+    "name": "Mobile",
+    "value": "mobile"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node", "express", "cors"],
+    "module": "NodeNext" /* Gestión de módulos moderna para Node.js */,
+    "moduleResolution": "NodeNext",
+    "outDir": "./dist" /* Carpeta donde se guardará el código compilado */,
+    "rootDir": "." /* Carpeta raíz de tu código fuente */,
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+
+  "include": ["app.ts", "src/**/*"]
+}

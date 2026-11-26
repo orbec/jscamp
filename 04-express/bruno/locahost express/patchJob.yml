@@ -1,0 +1,18 @@
+info:
+  name: patchJob
+  type: http
+  seq: 1
+
+http:
+  method: PATCH
+  url: http://localhost:1234/api/jobs/7a4d1d8b-1e45-4d8c-9f1a-8c2f9a9121a4
+  body:
+    type: json
+    data: '{"titulo": "Analista de Datos2"}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

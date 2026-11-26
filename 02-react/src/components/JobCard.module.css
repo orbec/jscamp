@@ -1,0 +1,10 @@
+button {
+  &.applyJob {
+    background: #09f;
+
+    &.isApplied {
+      background: #4caf50;
+      pointer-events: none;
+    }
+  }
+}

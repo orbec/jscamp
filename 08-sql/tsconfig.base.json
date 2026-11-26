@@ -1,0 +1,18 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    "target": "ES2022" /* Versión de JavaScript de salida */,
+    "allowJs": false,
+    "checkJs": false /* No lances errores en archivos .js todavía */,
+    "strict": true,
+    "esModuleInterop": true /* Compatibilidad con módulos CommonJS y ES */,
+    "skipLibCheck": true /* Acelera la compilación saltando revisión de librerías */,
+    "forceConsistentCasingInFileNames": true,
+    // Recommended Options
+    //"strict": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force"
+  }
+}

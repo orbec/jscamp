@@ -1,0 +1,38 @@
+info:
+  name: createJob
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:1234/api/jobs
+  body:
+    type: json
+    data: |-
+      {
+      "titulo":"Analista de Datos1",
+      "empresa":"Data Driven Co.",
+      "ubicacion":"Ciudad de México",
+      "descripcion":"Estamos buscando un analista de datos con experiencia en el manejo de grandes conjuntos de datos y herramientas de visualización. Se requiere conocimiento en SQL, Python y R.",
+      "data":{
+      "technology":[
+      "python",
+      "sql"
+      ],
+      "modalidad":"cdmx",
+      "nivel":"junior"
+      },
+      "content":{
+      "description":"Data Driven Co. está en busca de un Analista de Datos para unirse a nuestro equipo en Ciudad de México. Esta posición es ideal para profesionales que están comenzando su carrera en análisis de datos y desean trabajar con grandes volúmenes de información para generar insights valiosos que impulsen decisiones de negocio.",
+      "responsibilities":"- Recolectar, procesar y analizar grandes conjuntos de datos para identificar patrones y tendencias. - Crear visualizaciones e informes utilizando herramientas como Tableau o Power BI. - Colaborar con diferentes departamentos para entender sus necesidades de datos. - Escribir consultas SQL eficientes para extraer y transformar datos. - Desarrollar scripts en Python o R para automatizar análisis recurrentes. - Presentar hallazgos y recomendaciones a stakeholders no técnicos.",
+      "requirements":"- Título universitario en Estadística, Matemáticas, Ciencias de la Computación o campo relacionado. - Conocimiento sólido en SQL para consultas de bases de datos. - Experiencia con Python (Pandas, NumPy) o R para análisis de datos. - Familiaridad con herramientas de visualización de datos. - Capacidad analítica y atención al detalle. - Buenas habilidades de comunicación para explicar resultados técnicos.",
+      "about":"Data Driven Co. es una empresa líder en soluciones de análisis de datos que ayuda a organizaciones a tomar decisiones basadas en información. Ofrecemos un ambiente de aprendizaje continuo, oportunidades de crecimiento profesional y la posibilidad de trabajar con tecnologías de vanguardia en el campo del análisis de datos."
+      }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,20 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext" /* Reemplaza NodeNext por módulos de navegador */,
+    "moduleResolution": "bundler" /* Reemplaza NodeNext por la resolución de Vite */,
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ES2022"
+    ] /* Le da acceso a cosas como window, document, etc. */,
+    "allowImportingTsExtensions": true,
+    "types": [],
+    "noEmit": true,
+
+    "jsx": "react-jsx",
+    "outDir": "./dist" /* Carpeta donde se guardará el código compilado */,
+    "rootDir": "./src" /* Carpeta raíz de tu código fuente */
+  },
+  "include": ["src/**/*"]
+}
