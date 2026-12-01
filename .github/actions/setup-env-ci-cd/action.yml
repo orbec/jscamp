@@ -23,4 +23,6 @@ runs:
 
     - name: Install dependencies
       shell: bash
-      run: npm install --frozen-lockfile
+      run: |
+        cd 09-ci-cd
+        npm install --frozen-lockfile
