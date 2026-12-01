@@ -1,4 +1,3 @@
-import crypto from 'node:crypto'
 import {
   selectJobS,
   selectJobById,
@@ -32,8 +31,7 @@ export class JobModel {
       type,
       level,
       technology,
-      text,
-      offset
+      text
     )
     const total = filteredJobs.length
 

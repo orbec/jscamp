@@ -60,7 +60,7 @@ export class JobController {
       )
   }
 
-  static async replace (req: Request, res: Response) {}
+  static async replace (_req: Request, _res: Response) {}
 
   static async update (req: Request, res: Response) {
     const requestParam = req.params as GetByIdRequest

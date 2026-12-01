@@ -18,8 +18,7 @@ async function selectJobS (
   type?: Modalidad,
   level?: Nivel,
   technology?: string,
-  text?: string,
-  offset: string = '0'
+  text?: string
 ): Promise<{ jobs: Job[] }> {
   let query =
     'SELECT j.*, jd.modalidad, jd.nivel, GROUP_CONCAT(jt.technology) AS technologies, jc.description, jc.responsibilities, jc.requirements, jc.about FROM jobs j LEFT JOIN job_data jd ON j.id = jd.job_id LEFT JOIN job_technologies jt ON j.id = jt.job_id LEFT JOIN job_content jc ON j.id = jc.job_id'

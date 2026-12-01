@@ -15,6 +15,18 @@ Proyecto de ejemplo para utilizar **GitHub Actions** en la lección de integraci
 
 ```bash
 npm install
-npm run dev:backend
-npm run dev:frontend
+npm run dev:backend   # Backend (watch)
+npm run dev:frontend  # Frontend (Vite)
+
+# Lint (ESLint)
+npm run lint:backend   # Solo backend
+npm run lint:frontend  # Solo frontend
+npm run lint           # Los dos en serie
+
+# Tests
+npm run test:backend   # Solo backend (node:test)
+npm run test:frontend  # Solo frontend (vitest)
+npm run test           # Los dos en serie
 ```
+
+> Los comandos `lint` y `test` están pensados para usarse en CI/CD: si cualquiera de las partes falla, el script termina con código de error distinto de 0.

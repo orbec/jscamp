@@ -79,7 +79,7 @@ aiRouter.get('/summary/:id', async (req: Request, res: Response) => {
       response: res,
       stream: toTextStream({ stream: result.stream })
     })
-  } catch (error: any) {
+  } catch (error) {
     console.log(error)
 
     return res.status(500).json({ error: 'Error generating summary' })

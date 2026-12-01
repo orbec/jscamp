@@ -11,7 +11,7 @@ const corsMiddleware = ({
       origin: string | undefined,
       callback: (err: Error | null, allow?: boolean) => void
     ) => {
-      if (acceptedOrigins.includes(origin) || !origin) {
+      if (!origin || acceptedOrigins.includes(origin)) {
         return callback(null, true)
       }
       return callback(new Error('Origin not allowed'))

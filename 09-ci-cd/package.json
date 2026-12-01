@@ -9,7 +9,12 @@
   "scripts": {
     "dev:backend": "npm run watch --workspace=backend",
     "dev:frontend": "npm run dev --workspace=frontend",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "lint": "npm run lint:backend && npm run lint:frontend",
+    "lint:backend": "npm run lint --workspace=backend",
+    "lint:frontend": "npm run lint --workspace=frontend",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:backend": "npm run test --workspace=backend",
+    "test:frontend": "npm run test --workspace=frontend"
   },
   "keywords": [],
   "author": "",
@@ -17,7 +22,7 @@
   "type": "module",
   "devDependencies": {
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2"
+    "typescript": "~6.0.3"
   },
   "allowScripts": {
     "better-sqlite3@13.0.3": true
