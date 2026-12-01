@@ -8,6 +8,12 @@ inputs:
     default: '24'
     type: string
 
+  working-folder:
+    description: 'Working folder for npm install'
+    required: true
+    default: '09-ci-cd'
+    type: string
+
 outputs:
   node-version:
     description: 'Node.js version'
@@ -24,5 +30,5 @@ runs:
     - name: Install dependencies
       shell: bash
       run: |
-        cd 09-ci-cd
+        cd ${{ inputs.working-folder }}
         npm install --frozen-lockfile
