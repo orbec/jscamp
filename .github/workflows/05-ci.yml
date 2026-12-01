@@ -44,6 +44,25 @@ jobs:
             - name: Run tests
               run: npm run test:backend
     
+    backend-build:
+        needs: [backend-lint, backend-test]
+        runs-on: ubuntu-24.04
+        defaults:
+            run:
+                working-directory: 09-ci-cd
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@v6
+
+            - name: Set up Node.js
+              uses: ./.github/actions/setup-env-ci-cd
+              with:
+                node-version: '24'
+                working-folder: '09-ci-cd'
+
+            - name: Build backend
+              run: npm run build:backend
+    
     frontend-lint:
         runs-on: ubuntu-24.04
         defaults:
@@ -77,3 +96,20 @@ jobs:
 
             - name: Run tests
               run: npm run test:frontend
+
+    frontend-build:
+        needs: [frontend-lint, frontend-test]
+        runs-on: ubuntu-24.04
+        defaults:
+            run:
+                working-directory: 09-ci-cd
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@v6
+            - name: Set up Node.js
+              uses: ./.github/actions/setup-env-ci-cd
+              with:
+                node-version: '24'
+                working-folder: '09-ci-cd'
+            - name: Build frontend
+              run: npm run build:frontend
