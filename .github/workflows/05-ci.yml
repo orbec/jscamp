@@ -16,7 +16,7 @@ jobs:
         steps:
 
             - name: Set up Node.js
-              uses: ./.github/actions/setup-npm-ci-cd
+              uses: ./.github/actions/setup-env-ci-cd
 
             - name: Run linters
               run: npm run lint:backend
@@ -30,7 +30,7 @@ jobs:
     
 
             - name: Set up Node.js
-              uses: ./.github/actions/setup-npm-ci-cd
+              uses: ./.github/actions/setup-env-ci-cd
 
             - name: Run tests
               run: npm run test:backend
@@ -43,7 +43,7 @@ jobs:
         steps:
 
             - name: Set up Node.js
-              uses: ./.github/actions/setup-npm-ci-cd
+              uses: ./.github/actions/setup-env-ci-cd
 
             - name: Run linters
               run: npm run lint:frontend
@@ -56,7 +56,7 @@ jobs:
         steps:
               
             - name: Set up Node.js
-              uses: ./.github/actions/setup-npm-ci-cd
+              uses: ./.github/actions/setup-env-ci-cd
 
             - name: Run tests
               run: npm run test:frontend
