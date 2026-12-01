@@ -1,0 +1,27 @@
+name: Setup npm and Node.js for CI/CD
+description: Setup npm and Node.js for CI/CD
+
+inputs:
+  node-version:
+    description: 'Node.js version'
+    required: false
+    default: '24'
+    type: string
+
+outputs:
+  node-version:
+    description: 'Node.js version'
+    value: ${{ steps.setup-node.outputs.node-version}}
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Setup Node.js
+      id: setup-node
+      uses: actions/setup-node@v4
+      with:
+        node-version: ${{ inputs.node-version }}
+        cache: 'npm'
+
+    - name: Install dependencies
+      run: npm install --frozen-lockfile
